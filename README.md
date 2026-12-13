@@ -6,7 +6,7 @@
 
 ## 📱 如何安裝到 iPad / iPhone 主畫面（顯示足球 App 圖示）
 
-1. 使用 iPad / iPhone 的 **Safari 瀏覽器** 打開戰術板網址（建議上傳 `tacticalboard_public.html` 並改名為 `index.html`）。
+1. 使用 iPad / iPhone 的 **Safari 瀏覽器** 打開戰術板網址。
 2. 點擊瀏覽器右上角（或下方）的 **「分享」圖示**。
 3. 往下滑選擇 **「加入主畫面（Add to Home Screen）」** $\rightarrow$ 點擊 **「新增」**。
 4. 桌面即會出現專屬的 **⚽ 足球草地 App 圖示**，點開即為全螢幕無網址列的原生 App 體驗。
